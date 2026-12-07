@@ -1,25 +1,28 @@
 # Lead-Radar
 
-Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-06 23:26 UTC
+Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-07 17:13 UTC
 
 **So nutzt du die Liste:** Passenden Eintrag öffnen, prüfen, ob er noch offen ist, und Titel und Text an den Agenten geben. Der schreibt die Antwort plus Prototyp. Nur auf echte Gesuche antworten, Forenregeln beachten (siehe `sales/proposals.md`).
 
-**Markt (10 Tage):** 2 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
+**Markt (10 Tage):** 3 Gesuche (Nachfrage) · 1 Selbstangebote von Freelancern (Konkurrenz)
 
 ## Gesuche (Nachfrage)
 
 | Neu | Datum (UTC) | Quelle | Gesuch | Antworten |
 |---|---|---|---|---|
+| 🆕  | 2026-12-07 12:01 | n8n-Forum Jobs | [HIRING - AI Product Associate for Paid Ads Academy](https://community.n8n.io/t/hiring-ai-product-associate-for-paid-ads-academy/334241) | 0 |
 |  | 2026-12-02 13:32 | n8n-Forum Jobs | [\[HIRING\] n8n & AI Automation Developer – Long-Term Startup Partnership (Remote)](https://community.n8n.io/t/hiring-n8n-ai-automation-developer-long-term-startup-partnership-remote/333076) | 0 |
 |  | 2026-12-01 01:05 | n8n-Forum Jobs | [Looking for an automation engineer: n8n booking bot & stateful CRM sync workflow](https://community.n8n.io/t/looking-for-an-automation-engineer-n8n-booking-bot-stateful-crm-sync-workflow/332530) | 3 |
 
 
+_Auszüge der 1 neuen Gesuche stehen im Log des Action-Laufs (nicht im Repo, Datenschutz)._
 
 <details><summary>Selbstangebote anderer Freelancer (zur Wettbewerbsbeobachtung)</summary>
 
+- 2026-12-07 15:04 · n8n-Forum Jobs · [\[HIRING\] Freelancer or duo – AI automation pilot for a Portuguese accounting firm (fixed price, remote, Portuguese required)](https://community.n8n.io/t/hiring-freelancer-or-duo-ai-automation-pilot-for-a-portuguese-accounting-firm-fixed-price-remote-portuguese-required/334323)
 
 </details>
 
-> Quellen mit Fehlern: r/n8n: 403 Blocked (auch RSS); r/forhire: 403 Blocked (auch RSS); r/automation: 403 Blocked (auch RSS)
+> Quellen mit Fehlern: r/n8n: RSS ohne Einträge (vermutlich blockiert); r/forhire: RSS ohne Einträge (vermutlich blockiert); r/automation: RSS ohne Einträge (vermutlich blockiert)
 
 _Rohdaten pro Quelle (vor Filter): –_
