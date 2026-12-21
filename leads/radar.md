@@ -1,10 +1,10 @@
 # Lead-Radar
 
-Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-20 17:50 UTC
+Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-21 13:11 UTC
 
 **So nutzt du die Liste:** Passenden Eintrag öffnen, prüfen, ob er noch offen ist, und Titel und Text an den Agenten geben. Der schreibt die Antwort plus Prototyp. Nur auf echte Gesuche antworten, Forenregeln beachten (siehe `sales/proposals.md`).
 
-**Markt (10 Tage):** 7 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
+**Markt (10 Tage):** 6 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
 
 ## Gesuche (Nachfrage)
 
@@ -16,7 +16,6 @@ Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 T
 |  | 2026-12-15 10:46 | n8n-Forum Jobs | [Aguem apague o mey post de job](https://community.n8n.io/t/aguem-apague-o-mey-post-de-job/336722) | 0 |
 |  | 2026-12-14 04:35 | n8n-Forum Jobs | [\[HIRING\] Long-term n8n + AI voice developer for a US home services agency (remote, freelance)](https://community.n8n.io/t/hiring-long-term-n8n-ai-voice-developer-for-a-us-home-services-agency-remote-freelance/336171) | 0 |
 |  | 2026-12-14 01:08 | n8n-Forum Jobs | [\[Hiring\] Docker + Self-Hosted n8n + Playwright/Lighthouse Audit Microservice (Ubuntu 24.04 VPS) — Phase 1 Fixed Price ($200–$300) + Paid Phases 2–3](https://community.n8n.io/t/hiring-docker-self-hosted-n8n-playwright-lighthouse-audit-microservice-ubuntu-24-04-vps-phase-1-fixed-price-200-300-paid-phases-2-3/336010) | 0 |
-|  | 2026-12-11 11:13 | n8n-Forum Jobs | [\[HIRING\] AI Implementation Specialist — n8n / APIs / AI agents (remote, Poland, part-time)](https://community.n8n.io/t/hiring-ai-implementation-specialist-n8n-apis-ai-agents-remote-poland-part-time/335386) | 0 |
 
 
 
@@ -25,6 +24,6 @@ Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 T
 
 </details>
 
-> Quellen mit Fehlern: r/n8n: RSS ohne Einträge (vermutlich blockiert); r/forhire: RSS ohne Einträge (vermutlich blockiert); r/automation: RSS ohne Einträge (vermutlich blockiert)
+> Quellen mit Fehlern: r/n8n: 403 Blocked (auch RSS); r/forhire: 403 Blocked (auch RSS); r/automation: 403 Blocked (auch RSS)
 
 _Rohdaten pro Quelle (vor Filter): –_
