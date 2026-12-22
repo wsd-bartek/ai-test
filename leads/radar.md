@@ -1,15 +1,16 @@
 # Lead-Radar
 
-Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-21 21:43 UTC
+Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-22 12:48 UTC
 
 **So nutzt du die Liste:** Passenden Eintrag öffnen, prüfen, ob er noch offen ist, und Titel und Text an den Agenten geben. Der schreibt die Antwort plus Prototyp. Nur auf echte Gesuche antworten, Forenregeln beachten (siehe `sales/proposals.md`).
 
-**Markt (10 Tage):** 6 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
+**Markt (10 Tage):** 7 Gesuche (Nachfrage) · 1 Selbstangebote von Freelancern (Konkurrenz)
 
 ## Gesuche (Nachfrage)
 
 | Neu | Datum (UTC) | Quelle | Gesuch | Antworten |
 |---|---|---|---|---|
+|  | 2026-12-19 19:34 | n8n-Forum Jobs | [\[HIRING\] Founding Automation & Operations Assistant — Remote, Worldwide](https://community.n8n.io/t/hiring-founding-automation-operations-assistant-remote-worldwide/338456) | 0 |
 |  | 2026-12-17 07:58 | n8n-Forum Jobs | [Application for Phase 1 Docker, self-hosted n8n and Playwright audit](https://community.n8n.io/t/application-for-phase-1-docker-self-hosted-n8n-and-playwright-audit/337469) | 0 |
 |  | 2026-12-17 01:50 | n8n-Forum Jobs | [\[HIRING\] Automation Developer – AI & Workflow Automation (Remote, Worldwide)](https://community.n8n.io/t/hiring-automation-developer-ai-workflow-automation-remote-worldwide/337403) | 0 |
 |  | 2026-12-15 16:24 | n8n-Forum Jobs | [\[HIRING\] Founding Technical Lead – AI Automation (Remote, Anywhere in the World)](https://community.n8n.io/t/hiring-founding-technical-lead-ai-automation-remote-anywhere-in-the-world/336813) | 0 |
@@ -21,6 +22,7 @@ Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 T
 
 <details><summary>Selbstangebote anderer Freelancer (zur Wettbewerbsbeobachtung)</summary>
 
+- 2026-12-22 04:09 · n8n-Forum Jobs · [\[Hiring\] Python and n8n developer for a VPN service (remote)](https://community.n8n.io/t/hiring-python-and-n8n-developer-for-a-vpn-service-remote/339087)
 
 </details>
 
