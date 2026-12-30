@@ -1,15 +1,16 @@
 # Lead-Radar
 
-Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-30 12:56 UTC
+Automatisch aktualisiert (GitHub Actions). Öffentliche Gesuche der letzten 10 Tage. Stand: 2026-12-30 20:18 UTC
 
 **So nutzt du die Liste:** Passenden Eintrag öffnen, prüfen, ob er noch offen ist, und Titel und Text an den Agenten geben. Der schreibt die Antwort plus Prototyp. Nur auf echte Gesuche antworten, Forenregeln beachten (siehe `sales/proposals.md`).
 
-**Markt (10 Tage):** 7 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
+**Markt (10 Tage):** 8 Gesuche (Nachfrage) · 0 Selbstangebote von Freelancern (Konkurrenz)
 
 ## Gesuche (Nachfrage)
 
 | Neu | Datum (UTC) | Quelle | Gesuch | Antworten |
 |---|---|---|---|---|
+|  | 2026-12-28 10:35 | n8n-Forum Jobs | [Hiring 10 agent owners for a paid pilot: €45 research packs, pay only for rows that pass](https://community.n8n.io/t/hiring-10-agent-owners-for-a-paid-pilot-45-research-packs-pay-only-for-rows-that-pass/341358) | 0 |
 |  | 2026-12-28 06:35 | n8n-Forum Jobs | [\[HIRING\] AI Automation Developer — Long-Term Collaboration (Remote)](https://community.n8n.io/t/hiring-ai-automation-developer-long-term-collaboration-remote/341078) | 0 |
 |  | 2026-12-28 06:34 | n8n-Forum Jobs | [Remote Workflows and Integrations Software Engineer](https://community.n8n.io/t/remote-workflows-and-integrations-software-engineer/341074) | 0 |
 |  | 2026-12-28 06:23 | n8n-Forum Jobs | [\[HIRING\] Remote n8n Automation Builder for US/UK/AU Service Businesses (Milestone Pay)](https://community.n8n.io/t/hiring-remote-n8n-automation-builder-for-us-uk-au-service-businesses-milestone-pay/340912) | 0 |
